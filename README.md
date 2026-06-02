@@ -71,7 +71,7 @@ Skapa en `.env` (Baserat på `.env.example`):
 
 ```
 OPENAI_API_KEY=sk-...
-MODEL=gpt-4o-mini
+MODEL=gpt-5.4
 ```
 
 Starta servern:
